@@ -39,5 +39,6 @@ def draw_plot():
     
     # Save plot and return data for testing (as per boilerplate requirements)
     plt.savefig('sea_level_plot.png')
+    
     return plt.gca()
     
